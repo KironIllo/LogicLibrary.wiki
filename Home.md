@@ -6,4 +6,4 @@
 
 [_Инструкция по установке_](https://github.com/KironIllo/LogicLibrary/wiki/Installing)
 
-[_Запуск тестов_](https://github.com/KironIllo/LogicLibrary/wiki)
+[_Запуск тестов_](https://github.com/KironIllo/LogicLibrary/wiki/Tests)
