@@ -4,6 +4,6 @@
 Библиотека написана на языке _c#_.
 Для работы используются стандартные логические операторы языка.
 
-[_Инструкция по установке_](https://github.com/KironIllo/LogicLibrary/wiki)
+[_Инструкция по установке_](https://github.com/KironIllo/LogicLibrary/wiki/Installing)
 
 [_Запуск тестов_](https://github.com/KironIllo/LogicLibrary/wiki)
