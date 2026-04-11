@@ -1,6 +1,6 @@
 # Установка пакета
 
-Для начала необходимо добавить источник
+Для начала необходимо добавить источник (вместо github можно написать свое название)
 
     dotnet nuget add source --store-password-in-clear-text --name github https://nuget.pkg.github.com/KironIllo/index.json
 ***
